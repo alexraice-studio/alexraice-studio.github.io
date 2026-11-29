@@ -17,6 +17,20 @@ fetch('index-2.html').then(r=>r.text()).then(t=>{
     ['43824356_1794980304801594.mp4','Тишина заката'],
     ['676687391_1794075409676544.mp4','Афганский казан с фото, оживает по волшебству ИИ']
   ];
+    var NEW=[
+    ['novyy-god.mp4','Новый год: светящиеся слова под бит'],
+    ['foto-v-kartochku.mp4','Из обычного фото в карточку, которая продаёт']
+  ];
+  NEW.forEach(function(n){
+    var first=box.querySelector('video');if(!first)return;
+    var fig=first.parentNode.cloneNode(true);
+    var vv=fig.querySelector('video');
+    vv.setAttribute('src',n[0]);
+    vv.removeAttribute('poster');
+    vv.setAttribute('aria-label',n[1]);
+    fig.querySelector('figcaption').textContent=n[1];
+    box.appendChild(fig);
+  });
   for(var i=order.length-1;i>=0;i--){
     var e=f(order[i][0]);if(!e)continue;
     if(order[i][1]){e.querySelector('figcaption').textContent=order[i][1];e.querySelector('video').setAttribute('aria-label',order[i][1]);}
