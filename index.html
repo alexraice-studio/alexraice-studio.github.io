@@ -36,6 +36,7 @@ fetch('index-2.html').then(r=>r.text()).then(t=>{
     if(order[i][1]){e.querySelector('figcaption').textContent=order[i][1];e.querySelector('video').setAttribute('aria-label',order[i][1]);}
     box.insertBefore(e,box.firstChild);
   }
+   for(var j=0;j<NEW.length;j++){box.insertBefore(box.lastElementChild,box.firstChild);}
   c.parentNode.insertBefore(v,c);
   document.open();
   document.write('<!doctype html>'+d.documentElement.outerHTML);
