@@ -18,12 +18,11 @@ fetch('index-2.html').then(r=>r.text()).then(t=>{
     ['676687391_1794075409676544.mp4','Афганский казан с фото, оживает по волшебству ИИ']
   ];
     var NEW=[
-  ['rolik-09-12.mp4','Новогодняя история: две ёлки'],
-      ['bog-dal-situaciyu.mp4','Бог дал ситуацию'],
-      ['levoit-vital.mp4','Демо-ролик: очиститель воздуха Levoit Vital'],
-    ['novyy-god.mp4','Новый год: светящиеся слова под бит'],
-    ['foto-v-kartochku.mp4','Из обычного фото в карточку, которая продаёт']
-  ];
+  ['foto-v-kartochku.mp4','Из обычного фото в карточку, которая продаёт'],
+['levoit-vital.mp4','Демо-ролик: очиститель воздуха Levoit Vital'],
+['rolik-09-12.mp4','Новогодняя история: две ёлки'],
+['bog-dal-situaciyu.mp4','Бог дал ситуацию'],
+['novyy-god.mp4','Новый год: светящиеся слова под бит']
   NEW.forEach(function(n){
     var first=box.querySelector('video');if(!first)return;
     var fig=first.parentNode.cloneNode(true);
